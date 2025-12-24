@@ -1,67 +1,146 @@
-# Briefs Now - A News Aggregator App
+# Briefs Now - News Aggregator App
 
-![Briefs Now Screenshot](/public/assets/desktop-siteshot.png)
+![Briefs Now Screenshot](./public/assets/desktop-siteshot.png)
 
-Welcome to Briefs Now, a news aggregator app. This news application is built with React and the news data on this app is fetched from [newsapi.org](https://newsapi.org/).
+A modern news aggregator application built with React that fetches and displays curated news articles from [NewsAPI.org](https://newsapi.org/). Stay informed with the latest headlines across multiple categories.
 
 ## Table of Contents
 
 - [About](#about)
 - [Features](#features)
+- [Tech Stack](#tech-stack)
 - [Project Structure](#project-structure)
 - [Setup](#setup)
+- [Usage](#usage)
 
 ## About
 
-Briefs Now helps you find curated news article fetched from [newsapi.org](https://newsapi.org/) and bookmark the articles to read them at your convenience.
+Briefs Now is a full-featured news aggregator that allows users to browse news articles across various categories, bookmark their favorite articles, and manage their reading list. The app features user authentication powered by Firebase.
 
 ## Features
 
-- **Categories**: Discover a range of news articles on different topics, from health & sports to entertainment.
+### News Categories
+Browse news across multiple categories:
+- 📰 All News
+- 💻 Technology
+- 📈 Business
+- ⚽ Sports
+- 🎬 Entertainment
+- 🔬 Science
+- 🏥 Health
 
-- **Redux**: This project efficiently utilizes @reduxjs/toolkit and react-redux for state management and fetch api data using axios.
+### User Authentication
+- Sign up with email and password
+- Sign in to your account
+- Update profile information
+- Secure authentication via Firebase
 
-- **Context API**: This project efficiently utilizes context api for state management of authentication states and news articles.
+### Bookmarks
+- Save articles to read later
+- View all bookmarked articles in your account
+- Remove bookmarks when done
 
-- **User-Friendly Navigation**: Easily navigate through the app with ease.
+### Modern UI
+- Clean, dark-themed interface
+- Responsive design
+- Easy navigation between categories
 
-- **News Page**: Browse a curated news articles from different categories at `/news`.
+## Tech Stack
 
-- **User Authentication**: Securely log in or register for an account.
-  - **Login Page**: Log in with your email and password.
-  - **Registration**: Create a new account with email and password.
-  - **Switch Between Login and Register**: Conveniently switch between login and registration from the same page.
-
-- **Bookmark Functionality**: Add articles to your bookmarks, view them on the `/account/bookmarks` route. This page displays saved articles.
+- **Frontend**: React 18, React Router DOM
+- **State Management**: Redux Toolkit, React-Redux, Context API
+- **Styling**: SCSS, Material-UI, Emotion
+- **Backend/Auth**: Firebase (Authentication & Firestore)
+- **HTTP Client**: Axios
+- **Icons**: FontAwesome, MUI Icons
+- **Notifications**: React Hot Toast
 
 ## Project Structure
 
-The project is structured as follows:
+```
+src/
+├── app/              # Redux store configuration
+├── components/       # Reusable UI components
+│   ├── button/
+│   ├── footer/
+│   ├── form-input/
+│   ├── navbar/
+│   ├── news-box/
+│   └── news-box-account-page/
+├── context/          # React Context providers
+├── features/         # Redux slices
+├── lib/
+│   ├── config/       # Firebase configuration
+│   └── utils/        # Utility functions
+├── pages/            # Page components
+│   ├── account/
+│   ├── article/
+│   ├── bookmarked-articles/
+│   ├── general-news-page/
+│   ├── home/
+│   ├── signin/
+│   ├── signup/
+│   ├── topic-based-news/
+│   └── update-profile/
+├── routes/           # Route components
+└── style/            # Global styles
+```
 
-- `/public`: Contains static assets, including images.
-- `/src`: Contains the React application source code.
-  - `/app`: Store for redux.
-  - `/components`: React components for various parts of the app.
-  - `/features`: Reducers for the redux provider.
-  - `/context`: For state management within the app.
-  - `/lib`: Firebase configuration and initialization and utility functions.
-  - `/pages`: Pages for the app.
-  - `/routes`: Routes for the app.
-  - `/style`: CSS styles for the app.
- 
-
-  
 ## Setup
 
-To run this application locally, follow these steps:
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+- Firebase account (for authentication)
+- NewsAPI key
 
+### Installation
 
-2. Navigate to the project directory: `cd react-news-app`
-3. Install dependencies: `npm install`
-4. Start the development server: `npm start`
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/22bcs030/news_aggregator-.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd news_aggregator-
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env` file in the root directory and add your API keys:
+   ```env
+   REACT_APP_NEWS_API_KEY=your_newsapi_key
+   REACT_APP_FIREBASE_API_KEY=your_firebase_api_key
+   REACT_APP_FIREBASE_AUTH_DOMAIN=your_auth_domain
+   REACT_APP_FIREBASE_PROJECT_ID=your_project_id
+   ```
+
+5. Start the development server:
+   ```bash
+   npm start
+   ```
 
 ## Usage
 
-Once the development server is up and running, open your web browser and go to `http://localhost:3000` to see the project in action.
+Once the development server is running, open your browser and navigate to:
 
-©Amit 2025
+```
+http://localhost:3000
+```
+
+- Browse news articles on the home page
+- Click on category tabs to filter news
+- Sign up or sign in to bookmark articles
+- Access your bookmarks from the account page
+
+## License
+
+This project is private and for educational purposes.
+
+---
+
+© Amit 2025
